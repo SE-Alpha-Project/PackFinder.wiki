@@ -1,0 +1,5 @@
+* NC State Exclusivity: Designed exclusively for NC State students, ensuring a secure and community-focused environment where you can connect with fellow students.
+* Tailored Roommate Search: Our Wolf Filter lets you refine your search based on specific criteria, helping you find roommates who match your lifestyle and preferences.
+* Smart Matching System: Our advanced matching algorithm uses Manhattan Distance to provide precise roommate recommendations, taking your preferences into account for optimal pairings.
+* Enhanced Security Features: With integrated email verification and password reset options, your account security is our priority, giving you peace of mind as you connect with others.
+* Customizable Visibility Settings: Manage your roommate search status effortlessly with our visibility controls, allowing you to choose when and how you appear to potential matches.
