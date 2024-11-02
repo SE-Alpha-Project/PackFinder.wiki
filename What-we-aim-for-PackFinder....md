@@ -1,0 +1,5 @@
+* Pack Connect: Our personalized in-app chat that connects you with potential roommates based on your lifestyle preferences and interests, helping you find your ideal living partner within the Wolfpack community.
+* Roommate Compatibility Calculator: Estimate compatibility scores with potential roommates by considering factors like lifestyle, interests, and habits, making it easier to find someone you’ll get along with.
+* Howl Alerts: Receive real-time notifications when new compatible roommates join the platform or when your saved matches update their profiles.
+* Automated Testing: Benefit from a reliable experience with automated testing through GitHub workflows, ensuring the platform runs smoothly and efficiently.
+* Roommate Agreement Builder: Create a customized roommate agreement template based on your selected preferences and boundaries, making expectations clear and reducing future misunderstandings.
