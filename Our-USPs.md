@@ -1,0 +1,4 @@
+* Easy and Efficient Matching: Our advanced matching algorithms simplify the roommate search process, ensuring you find compatible roommates quickly and easily.
+* Robust API Integration: Our platform features numerous API routes, making it easy for third-party apps to connect with us, enhancing data accuracy and offering seamless compatibility with your favorite tools.
+* Weighted Filtering System: Prioritize what matters most to you with our weighted filtering, allowing you to adjust preferences for lifestyle habits, cleanliness, schedules, and more, ensuring matches align closely with your top priorities.
+* Comprehensive User Profiles: Get a detailed view of potential roommates through in-depth profiles that cover everything from hobbies to daily routines, so you can find someone who truly fits your lifestyle.
